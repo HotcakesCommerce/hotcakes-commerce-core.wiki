@@ -1,1 +1,12 @@
-Welcome to the core wiki!
+This is a working series of documents where we'll all contribute documentation relevant to enhancing all aspects of the source code for [Hotcakes Commerce](https://hotcakes.org).
+
+Relevant Wiki Articles:
+
+* [How to contribute source code updates](https://github.com/HotcakesCommerce/core/wiki/How-to-Contribute-Your-Own-Code)
+
+External Resources:
+
+* [Hotcakes Commerce Community](https://hotcakes.org/Community)
+* [Download Hotcakes Commerce](https://hotcakes.org/Resources/Downloads)
+* [Official Hotcakes Commerce Documentation](https://hotcakescommerce.zendesk.com/hc)
+* [Hotcakes Commerce Support](https://upendoventures.com/Support)
