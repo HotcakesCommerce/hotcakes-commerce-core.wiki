@@ -2,6 +2,7 @@ This is a working series of documents where we'll all contribute documentation r
 
 Relevant Wiki Articles:
 
+* [Getting Started with the Source Code](https://github.com/HotcakesCommerce/core/wiki/Getting-Started-with-the-Source-Code)
 * [How to contribute source code updates](https://github.com/HotcakesCommerce/core/wiki/How-to-Contribute-Your-Own-Code)
 
 External Resources:
