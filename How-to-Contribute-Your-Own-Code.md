@@ -4,7 +4,7 @@ Here are the general steps to contributing to the Hotcakes Commerce project.  If
 
 1. Fork the project to your own GitHub account.
 2. Find or create an Issue to work on.
-3. Create a branch based on the upstream\Development branch.  Ideally, you should name the branch something that resembles the Issue.
+3. Create a branch based on the upstream\Development branch.  Ideally, you should name the branch something that resembles the Issue.  For example:  Issues\Issue-12345
 4. Perform your work to fully resolve the Issue.  Your work should include code comments, documentation, and localization when possible.  You should perform as much of your own QA testing as possible.
 5. Create a pull request.
 6. STOP working on that branch.  
