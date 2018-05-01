@@ -4,9 +4,9 @@ When creating the issue, please create it using the following format...
 
 ***
 
-**DNN Version:**  00.00.00
-**DNN Edition:**  Evoq/Platform
-**Hotcakes Version:**  00.00.00
+**DNN Version:**  00.00.00 
+**DNN Edition:**  Evoq/Platform 
+**Hotcakes Version:**  00.00.00 
 
 **Steps to Reproduce:**
 
