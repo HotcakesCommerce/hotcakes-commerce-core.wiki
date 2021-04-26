@@ -1,4 +1,4 @@
-This is a working series of documents where we'll all contribute documentation relevant to enhancing all aspects of the source code for [Hotcakes Commerce](https://hotcakes.org).
+This is a working series of documents where we'll all contribute documentation relevant to enhancing all aspects of the source code for [Hotcakes Commerce](https://mmmcommerce.com).
 
 Relevant Wiki Articles:
 
