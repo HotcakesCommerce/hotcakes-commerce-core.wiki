@@ -1,2 +1,1 @@
-Hotcakes Commerce is an innovation project by [Arrow Digital](http://arrowdigital.com/open-source/hotcakes?utm_source=GitHub&utm_content=Footer)  
-Hotcakes Commerce support is provided by [Upendo Ventures](https://upendoventures.com/Support?utm_source=GitHub&utm_content=Footer)
+Hotcakes Commerce is maintained and supported by [Upendo Ventures](https://upendoventures.com/Support?utm_source=GitHub&utm_content=Footer)
