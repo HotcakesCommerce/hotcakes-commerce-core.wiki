@@ -1,1 +1,1 @@
-Hotcakes Commerce is maintained and supported by [Upendo Ventures](https://upendoventures.com/Support?utm_source=GitHub&utm_content=Footer)
+[Hotcakes Commerce is maintained and supported by Upendo Ventures](https://upendoventures.com/Support?utm_source=GitHub&utm_content=Footer)
