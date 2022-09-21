@@ -7,7 +7,7 @@ Getting started with the source code requires a few steps.  First and foremost, 
 5. Clone your repository into the empty `Hotcakes` folder.  
 6. Be sure to have this repository added as the `upstream` remote and your repository as the `origin` remote.  
 7. Update the `web.config` to reflect your database connection string.  
-8. Copy the contents of the folder in `C:\Work\Hotcakes\Website\Portals_default` to the same folder inside the cloned Hotcakes repository (do not overwrite any files, just copy the missing files and skip the others).  
+8. Copy the contents of the folder in `C:\Work\Hotcakes\Website\Portals\_default` to the same folder inside the cloned Hotcakes repository (do not overwrite any files, just copy the missing files and skip the others).  
 9. Delete all of the files in the `Website` directory, including the `Website` folder.
 10. Move the contents of the cloned Hotcakes repository to the directory where I created the DNN solution, in this case, `C:\Work\Hotcakes\`.  
 
